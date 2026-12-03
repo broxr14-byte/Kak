@@ -45,13 +45,13 @@ from aiogram.types import (
 # ==========================================
 # CONFIGURATION
 # ==========================================
-BOT_TOKEN = "9219311697:AAHuPupIMv96kV9yL_MHJrMEWnuHBBc3RdI"
+BOT_TOKEN = ""
 BOT_USERNAME = "@Donat_Hosting_Bot"
-ADMIN_IDS = [7071233939]
-ADMIN_CONTACT = "@Kailang_ii"
+ADMIN_IDS = [8371081776]
+ADMIN_CONTACT = "@Kailang_Support"
 
 # ABA KHQR Payment API (https://khqrpay.site)
-KHQRPAY_API_KEY = "sk_98c99cdfff01a78707b83590dd181d709c04869a721ce304"  # <-- ដាក់ API Key ពី khqrpay.site នៅទីនេះ
+KHQRPAY_API_KEY = ""  # <-- ដាក់ API Key ពី khqrpay.site នៅទីនេះ
 KHQRPAY_BASE_URL = "https://khqrpay.site"
 KHQRPAY_WEBHOOK_URL = ""     # (Optional) https://yourdomain.com/webhook/khqrpay
 KHQRPAY_WEBHOOK_SECRET = ""  # (Optional) Webhook signing secret
