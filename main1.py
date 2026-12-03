@@ -606,14 +606,14 @@ async def send_admin_panel(chat_id):
     kb = InlineKeyboardMarkup(inline_keyboard=[
         [IBtn(text="គ្រុបគ្រងផលលិតផល", callback_data="adm_manage_products", style="primary", icon_custom_emoji_id="5312361253610475399")],
         [IBtn(text="មើលស្តុក ( Views Stock )", callback_data="adm_view_stock", style="primary", icon_custom_emoji_id="6138721800403559725")],
-        [IBtn(text="គ្រប់គ្រងស្តុក ( Abb/Delete )", callback_data="adm_manage_stock", style="success", icon_custom_emoji_id="6138856219995021560")],
+        [IBtn(text="គ្រប់គ្រងស្តុក ( Add/Delete )", callback_data="adm_manage_stock", style="success", icon_custom_emoji_id="6138856219995021560")],
         [IBtn(text="Broadcast", callback_data="adm_broadcast", style="primary", icon_custom_emoji_id="5260268501515377807")],
         [IBtn(text="គ្រប់គ្រង់ ( Reseller )", callback_data="adm_reseller", style="primary", icon_custom_emoji_id="6136265963873511020")],
         [IBtn(text="កំណត់ Group/Chanel វិក្កយប័ត្រ", callback_data="adm_channel", style="primary", icon_custom_emoji_id="5445221832074483553")],
         [IBtn(text="ដាក់វីដេអូ/រូបភាព /start", callback_data="adm_start_media", style="primary", icon_custom_emoji_id="6138556641731159070")],
         [IBtn(text="Setting Payment ABA Pay", callback_data="adm_pay_aba", style="primary")],
         [IBtn(text="Setting Payment Bakong", callback_data="adm_pay_bakong", style="primary")],
-        [IBtn(text="កែបូតុង Contact Admin", callback_data="adm_edit_contact", style="primary", icon_custom_emoji_id="6151989590036065945")]
+        
     ])
     await bot.send_message(chat_id, "<tg-emoji emoji-id=\"5890864241388293875\">⚙️</tg-emoji> <b>ផ្ទាំងគ្របគ្រង់អេតមីនឆ្លាតវ័យ</b>\nសូមជ្រើសរើសមុខងារខាងក្រោម៖", reply_markup=kb)
 
@@ -1160,7 +1160,7 @@ async def adm_pay_toggle(call: CallbackQuery):
 # ====================================================================================================
 
 async def main():
-    logger.info("🚀 BLACK MOD KEY BOT IS RUNNING...")
+    logger.info("🚀 BOT IS RUNNING...")
     await dp.start_polling(bot)
 
 if __name__ == "__main__":
