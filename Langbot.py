@@ -39,7 +39,7 @@ from aiogram.enums import ParseMode
 # [ កំណត់រចនាសម្ព័ន្ធទូទៅ ]
 # ====================================================================================================
 
-BOT_TOKEN = "9177464928:AAE1xF1en5V8R_S0S-FAO8sdgwruuepHWPQ"
+BOT_TOKEN = ""
 OWNER_ID = 8371081776
 MAIN_BOT_ID = int(BOT_TOKEN.split(':')[0])
 
@@ -69,7 +69,7 @@ except Exception:
 
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - [%(levelname)s] - %(message)s')
-logger = logging.getLogger("vbenstoreBot")
+logger = logging.getLogger("langstoreBot")
 
 bot = Bot(token=BOT_TOKEN, default=DefaultBotProperties(parse_mode=ParseMode.HTML))
 dp = Dispatcher()
@@ -2086,7 +2086,7 @@ def get_start_inline_kb(is_admin=False):
         [IBtn(text="Contact Admin / ទាក់ទងអ្នកគ្រប់គ្រង", url=contact_target, style="success", icon_custom_emoji_id="5445046442789999895", btn_key="contact")],
     ]
     if is_admin:
-        rows.append([IBtn(text="ADMIN PANEL / អ្នកកាន់បត", callback_data="admin_panel", style="danger", icon_custom_emoji_id="5444869180899752137", btn_key="adminpanel")])
+        rows.append([IBtn(text="ADMIN PANEL", callback_data="admin_panel", style="danger", icon_custom_emoji_id="5444869180899752137", btn_key="adminpanel")])
     return InlineKeyboardMarkup(inline_keyboard=rows)
 
 
@@ -5097,11 +5097,11 @@ async def adm_check_rp_profiles_handler(call: CallbackQuery):
 
 @dp.callback_query(F.data == "adm_edit_contact_url")
 async def adm_edit_contact_url_prompt(call: CallbackQuery, state: FSMContext):
-    curr = get_setting('contact_admin_url', 'https://t.me/Vbenstore168')
+    curr = get_setting('contact_admin_url', 'https://t.me/Kailang_Support')
     await call.message.edit_text(
         f"✏️ <b>សូមវាយបញ្ចូល Username ឬ Link Telegram ឬ User ID សម្រាប់ Contact Admin៖</b>\n"
         f"(បច្ចុប្បន្ន: <code>{escape_html(curr)}</code>)\n\n"
-        f"👉 <i>ឧទាហរណ៍: <code>Vbenstore168</code> ឬ <code>@Vbenstore168</code> ឬ <code>https://t.me/Vbenstore168</code></i>",
+        f"👉 <i>ឧទាហរណ៍: <code>Kailang_Support</code> ឬ <code>@Kailang_Support</code> ឬ <codehttps://t.me/Kailang_Support</code></i>",
         reply_markup=cancel_inline()
     )
     await state.set_state(AdminContentSetting.contact_url)
