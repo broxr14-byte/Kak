@@ -2789,7 +2789,7 @@ async def topup_main():
 # ==================================================================================================
 
 # ====================================================================================================
-# 🤖 NAJA  MOD KEY BOT - AUTOMATION SYSTEM (ULTIMATE UPDATE PRO)
+# 🤖 LANG  MOD KEY BOT - AUTOMATION SYSTEM (ULTIMATE UPDATE PRO)
 # ====================================================================================================
 
 import os
@@ -2868,7 +2868,7 @@ sm_bot = _SmBotProxy()
 dp_sellmod = Dispatcher()
 
 # Context variables សម្រាប់បំបែក Database និង Owner ដាច់ដោយឡែកពីគ្នាគ្រប់ Bot កូនទាំងអស់
-sm_current_db_var = contextvars.ContextVar('current_db', default='vbenstore.db')
+sm_current_db_var = contextvars.ContextVar('current_db', default='langstore.db')
 sm_current_owner_var = contextvars.ContextVar('current_owner', default=sm_OWNER_ID)
 sm_is_clone_var = contextvars.ContextVar('is_clone', default=False)
 
