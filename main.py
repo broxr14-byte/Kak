@@ -36,7 +36,7 @@ from aiogram.types import (
 # ==============================================================================
 # CONFIGURATION (កំណត់ Token, Owner ID និង API Key នៅទីនេះដោយផ្ទាល់ មិនបាច់ប្រើ .env)
 # ==============================================================================
-BOT_TOKEN = "9264669756:AAHiYFVWV7ZTOBWP4sm2hf9Bt9VdNMsACTY"
+BOT_TOKEN = ""
 OWNER_IDS = {8371081776}  # ដាក់ Telegram User ID របស់ Owner (មិនអាចដកចេញពី Admin បានទេ)
 KHQRPAY_API_KEY = "sk_your_khqrpay_api_key"  # API Key ពី khqrpay.site
 
@@ -1079,7 +1079,7 @@ async def broadcast_html_with_buy_btn(
 
 
 # ==============================================================================
-# CUSTOMER FLOW (/start -> ទិញឥឡូវនេះ -> Product -> Plan -> ACLEDA / KHQR)
+# CUSTOMER FLOW (/start -> ទិញឥឡូវនេះ -> Product -> Plan -> ABA PAY / KHQR)
 # ==============================================================================
 @router.message(CommandStart())
 async def cmd_start(message: Message, state: FSMContext, bot: Bot) -> None:
@@ -1480,7 +1480,7 @@ async def build_payment_screen(plan_id: int, qty: int = 1) -> Tuple[str, InlineK
         buttons.append(
             [
                 ikb_btn(
-                    text="ACLEDA",
+                    text="ABA PAY",
                     callback_data=f"pay:acleda:{plan_id}:{qty}",
                     style="primary",
                     icon_custom_emoji_id=EMOJI_ACLEDA,
@@ -2015,7 +2015,7 @@ async def fulfill_paid_order(bot: Bot, payment_id: str) -> Tuple[bool, str]:
                     ikb_btn(
                         text="របៀបដាក់",
                         url=guide_url,
-                        style="primary",
+                        style="danger",
                         icon_custom_emoji_id=EMOJI_SUCCESS_GUIDE_BTN,
                     )
                 ]
@@ -2277,9 +2277,9 @@ async def cb_adm_admins_menu(callback: CallbackQuery) -> None:
         return
     kb = InlineKeyboardMarkup(
         inline_keyboard=[
-            [ikb_btn("👀 មើល អេតមីន", callback_data="adm:admins_view")],
-            [ikb_btn("➕ អេត មីន", callback_data="adm:admins_add")],
-            [ikb_btn("➖ ដកអេតមីន", callback_data="adm:admins_del_list")],
+            [ikb_btn("👀 View Admin", callback_data="adm:admins_view")],
+            [ikb_btn("➕ Add Admin", callback_data="adm:admins_add")],
+            [ikb_btn("➖ Delete Admin", callback_data="adm:admins_del_list")],
             [ikb_btn("⬅️ ត្រឡប់ក្រោយ", callback_data="adm:settings_menu")],
         ]
     )
@@ -4136,7 +4136,7 @@ async def main() -> None:
         [
             BotCommand(command="start", description="ចាប់ផ្ដើមប្រព័ន្ធ"),
             BotCommand(command="buy_now", description="ទិញឥឡូវនេះ"),
-            BotCommand(command="my_order", description="ការបព្ជាទិញរបស់ខ្ញុំ"),
+            BotCommand(command="order", description="ការបព្ជាទិញរបស់ខ្ញុំ"),
         ]
     )
     logger.info("Starting Auto Store Bot...")
