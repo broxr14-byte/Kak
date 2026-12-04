@@ -37,7 +37,7 @@ from aiogram.types import (
 # CONFIGURATION (កំណត់ Token, Owner ID និង API Key នៅទីនេះដោយផ្ទាល់ មិនបាច់ប្រើ .env)
 # ==============================================================================
 BOT_TOKEN = "9264669756:AAHiYFVWV7ZTOBWP4sm2hf9Bt9VdNMsACTY"
-OWNER_IDS = {7071233939}  # ដាក់ Telegram User ID របស់ Owner (មិនអាចដកចេញពី Admin បានទេ)
+OWNER_IDS = {8371081776}  # ដាក់ Telegram User ID របស់ Owner (មិនអាចដកចេញពី Admin បានទេ)
 KHQRPAY_API_KEY = "sk_your_khqrpay_api_key"  # API Key ពី khqrpay.site
 
 KHQRPAY_BASE_URL = "https://khqrpay.site"
@@ -1162,7 +1162,7 @@ def build_products_keyboard(products: List[Tuple[int, str, Optional[str], int, i
     buttons.append(
         [
             ikb_btn(
-                text="ទាក់ទង អេតមីន",
+                text="Contact Admin",
                 url=CONTACT_ADMIN_URL,
                 style="success",
                 icon_custom_emoji_id=EMOJI_CONTACT_ADMIN,
@@ -1172,7 +1172,7 @@ def build_products_keyboard(products: List[Tuple[int, str, Optional[str], int, i
     return InlineKeyboardMarkup(inline_keyboard=buttons)
 
 
-@router.message(Command("vben"))
+@router.message(Command("buy_now"))
 @router.message(F.text == "ទិញឥឡូវនេះ")
 async def handle_buy_now(message: Message, state: FSMContext) -> None:
     await state.clear()
@@ -1184,7 +1184,7 @@ async def handle_buy_now(message: Message, state: FSMContext) -> None:
                 inline_keyboard=[
                     [
                         ikb_btn(
-                            text="ទាក់ទង អេតមីន",
+                            text="Contact Admin",
                             url=CONTACT_ADMIN_URL,
                             style="success",
                             icon_custom_emoji_id=EMOJI_CONTACT_ADMIN,
@@ -4135,8 +4135,8 @@ async def main() -> None:
     await bot.set_my_commands(
         [
             BotCommand(command="start", description="ចាប់ផ្ដើមប្រព័ន្ធ"),
-            BotCommand(command="vben", description="ទិញឥឡូវនេះ"),
-            BotCommand(command="vben_order", description="ការបព្ជាទិញរបស់ខ្ញុំ"),
+            BotCommand(command="buy_now", description="ទិញឥឡូវនេះ"),
+            BotCommand(command="my_order", description="ការបព្ជាទិញរបស់ខ្ញុំ"),
         ]
     )
     logger.info("Starting Auto Store Bot...")
