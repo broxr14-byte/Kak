@@ -1,5 +1,5 @@
 # ====================================================================================================
-# 🤖 NAJA  MOD KEY BOT - AUTOMATION SYSTEM (ULTIMATE UPDATE PRO)
+# 🤖 KAILANG  MOD KEY BOT - AUTOMATION SYSTEM (ULTIMATE UPDATE PRO)
 # ====================================================================================================
 
 import os
