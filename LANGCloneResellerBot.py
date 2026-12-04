@@ -1,5 +1,5 @@
 # ====================================================================================================
-# 🤖 VBEN CLONE BOT | RESELLER (COMBINED TOPUP + SELL MOD)
+# 🤖 LANG CLONE BOT | RESELLER (COMBINED TOPUP + SELL MOD)
 # ====================================================================================================
 
 import sys
@@ -56,7 +56,7 @@ from aiogram.enums import ParseMode
 # [ កំណត់រចនាសម្ព័ន្ធទូទៅ ]
 # =====================================================================
 TOPUP_BOT_TOKEN = ""
-ADMIN_ID = 7708363434
+ADMIN_ID = 8371081776
 
 # logging configured in main
 _topup_default_bot = None
@@ -2828,8 +2828,8 @@ from aiogram.enums import ParseMode
 # [ កំណត់រចនាសម្ព័ន្ធទូទៅ ]
 # ====================================================================================================
 
-sm_BOT_TOKEN = "9264669756:AAHiYFVWV7ZTOBWP4sm2hf9Bt9VdNMsACTY"
-sm_OWNER_ID = 7708363434
+sm_BOT_TOKEN = ""
+sm_OWNER_ID = 8371081776
 sm_MAIN_BOT_ID = 0
 
 # 🚀 ABA API URL (https://khmer-system.com)
@@ -6865,11 +6865,11 @@ async def sm_save_bakong_token(msg: Message, state: FSMContext):
 
 @dp_sellmod.callback_query(F.data == "adm_edit_contact_url")
 async def sm_adm_edit_contact_url_prompt(call: CallbackQuery, state: FSMContext):
-    curr = sm_get_setting('contact_admin_url', 'https://t.me/Vbenstore168')
+    curr = sm_get_setting('contact_admin_url', 'https://t.me/Kailang_Support')
     await call.message.edit_text(
         f"✏️ <b>សូមវាយបញ្ចូល Username ឬ Link Telegram ឬ User ID សម្រាប់ Contact Admin៖</b>\n"
         f"(បច្ចុប្បន្ន: <code>{sm_escape_html(curr)}</code>)\n\n"
-        f"👉 <i>ឧទាហរណ៍: <code>Vbenstore168</code> ឬ <code>@Vbenstore168</code> ឬ <code>https://t.me/Vbenstore168</code></i>",
+        f"👉 <i>ឧទាហរណ៍: <code>Kailang_Support</code> ឬ <code>@Vbenstore168</code> ឬ <code>https://t.me/Kailang_Support</code></i>",
         reply_markup=sm_cancel_inline()
     )
     await state.set_state(sm_AdminContentSetting.contact_url)
@@ -8565,10 +8565,10 @@ from aiogram.exceptions import (
 # [ CONFIGURATION ]
 # ====================================================================================================
 
-rk_BOT_TOKEN = "9241654881:AAFgQpDJfs1pUXGSvSH6Or2bKtzzRHA1ZhY"
-rk_OWNER_ID  = 7071233939
+rk_BOT_TOKEN = ""
+rk_OWNER_ID  = 8371081776
 
-rk_KHQR_API_KEY    = "sk_2c76ee348e2144896e741646ca5aab0374d3dac6157d8bb7"
+rk_KHQR_API_KEY    = "sk_bab39d4f6b62c7c91111221abc0a94b3e371e-daef41b"
 rk_KHQR_CREATE_URL        = "https://khqrpay.site/api/v1/aba/create"
 rk_KHQR_BAKONG_CREATE_URL = "https://khqrpay.site/api/v1/bakong/create"
 rk_KHQR_CHECK_URL         = "https://khqrpay.site/api/v1/payment"
@@ -8895,8 +8895,8 @@ rk_DEFAULT_DB = {
     "orders": [],
     "clones": [],
     "settings": {
-        "contact_admin": "@Vbenstore",
-        "bot_name": "REACH MOD VIP",
+        "contact_admin": "@Kailang_Support",
+        "bot_name": "LANG MOD VIP",
         "maintenance": "0",
         "order_group_id": "",
         "reseller_group_id": "",
