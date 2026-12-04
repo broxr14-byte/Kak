@@ -5101,7 +5101,7 @@ async def adm_edit_contact_url_prompt(call: CallbackQuery, state: FSMContext):
     await call.message.edit_text(
         f"✏️ <b>សូមវាយបញ្ចូល Username ឬ Link Telegram ឬ User ID សម្រាប់ Contact Admin៖</b>\n"
         f"(បច្ចុប្បន្ន: <code>{escape_html(curr)}</code>)\n\n"
-        f"👉 <i>ឧទាហរណ៍: <code>Kailang_Support</code> ឬ <code>@Kailang_Support</code> ឬ <codehttps://t.me/Kailang_Support</code></i>",
+        f"👉 <i>ឧទាហរណ៍: <code>@Kailang_Support</code> ឬ <code>@Kailang_Support</code> ឬ <code>https://t.me/Kailang_Support</code></i>",
         reply_markup=cancel_inline()
     )
     await state.set_state(AdminContentSetting.contact_url)
